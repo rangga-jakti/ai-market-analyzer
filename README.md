@@ -4,17 +4,11 @@
 
 Over the past few days, I built and deployed a full-stack AI-powered market analysis platform that helps users discover business opportunities using real Google Trends data.
 
-The application is now live in production and accessible online.
-
 ![Python](https://img.shields.io/badge/Python-3.12-blue?style=flat-square&logo=python)
 ![Django](https://img.shields.io/badge/Django-6.0-green?style=flat-square&logo=django)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18-blue?style=flat-square&logo=postgresql)
 ![License](https://img.shields.io/badge/License-MIT-orange?style=flat-square)
 
----
-
-## Live Demo
-# https://trendscope.up.railway.app
 ---
 
 ## Features
