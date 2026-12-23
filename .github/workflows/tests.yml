@@ -6,6 +6,9 @@ on:
   pull_request:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -17,5 +20,5 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Run smoke tests
-        run: python -m unittest tests.test_smoke -v
+      - name: Run tests
+        run: python -m unittest tests.test_smoke tests.test_scoring_service -v
