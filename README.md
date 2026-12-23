@@ -13,13 +13,13 @@ Over the past few days, I built and deployed a full-stack AI-powered market anal
 
 ## Features
 
-- **Real-time Google Trends Analysis** — Fetch live trend data from the past 3 months
-- **Multi-factor Trend Scoring** — Score 0–100 based on average interest, momentum, and consistency
-- **AI Business Insights** — Automated business recommendations powered by Groq LLM (llama-3.3-70b)
-- **Keyword Comparison** — Head-to-head comparison of two keywords with interactive charts
-- **Timeframe Selector** — Filter chart data by 7 days, 1 month, 3 months, or all time
-- **User Authentication** — Register, login, and personal analysis dashboard per user
-- **Dynamic Trending Chips** — Homepage trending keywords updated from real usage data
+- **Real-time Google Trends Analysis** - Fetch live trend data from the past 3 months
+- **Multi-factor Trend Scoring** - Score 0-100 based on average interest, momentum, and consistency
+- **AI Business Insights** - Automated business recommendations powered by Groq LLM (llama-3.3-70b)
+- **Keyword Comparison** - Head-to-head comparison of two keywords with interactive charts
+- **Timeframe Selector** - Filter chart data by 7 days, 1 month, 3 months, or all time
+- **User Authentication** - Register, login, and personal analysis dashboard per user
+- **Dynamic Trending Chips** - Homepage trending keywords updated from real usage data
 
 ---
 
@@ -42,7 +42,7 @@ Over the past few days, I built and deployed a full-stack AI-powered market anal
 ### Prerequisites
 - Python 3.12+
 - PostgreSQL 18
-- Groq API Key — free at [console.groq.com](https://console.groq.com)
+- Groq API Key - free at [console.groq.com](https://console.groq.com)
 
 ### Setup
 
